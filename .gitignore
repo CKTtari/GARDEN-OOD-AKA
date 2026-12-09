@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+data/
+runs/
+results/
+*.bin
+*.csv
+*.npz
+*.exe
+src/cpp/garden_feature_runtime
+src/cpp/garden_query_runtime
+src/cpp/garden_baseline_runtime

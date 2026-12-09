@@ -11,7 +11,7 @@ GARDEN detects unsupported queries over typed agent-memory graphs and routes mis
 ## Repository structure
 
 - `experiments/`: dataset adapters, feature export, detector, acquisition, runtime, and downstream evaluation drivers.
-- `src/cpp/`: native feature and runtime implementations.
+- `src/`: native C++ feature and runtime implementations.
 - `data/`: downloaded benchmark files and generated preprocessing artifacts.
 - `results/`: generated experiment outputs.
 
@@ -109,11 +109,11 @@ python experiments/garden_reliability_gated_detector_run.py --datasets fever,mul
 python experiments/evaluate_acquisition.py --scores results/garden_reliability_gated_fever-multifc_rq6_scores.csv --operating results/garden_reliability_gated_fever-multifc_rq6_operating.csv --datasets fever,multifc --model all-MiniLM-L6-v2
 ```
 
-RQ7 runs the native query-runtime and baseline-runtime drivers; both compile their C++ sources from `src/cpp/` when needed:
+RQ7 runs the native query-runtime and baseline-runtime drivers; both compile their C++ sources from `src/` when needed:
 
 ```sh
 python experiments/garden_query_runtime_run.py --datasets longmemeval locomo multihoprag fever --threads 16 --run-id runtime
-python experiments/garden_baseline_cpp_runtime_run.py --datasets longmemeval,locomo,multihoprag,fever --runtime-config results/cpp-runtime/garden_cpp_runtime_latency_config_runtime.json --split test --threads 16
+python experiments/garden_baseline_cpp_runtime_run.py --datasets longmemeval,locomo,multihoprag,fever --runtime-config results/cpp-runtime/garden_cpp_runtime_latency_config_runtime.json --split validation --threads 16
 ```
 
 RQ8 uses the local Qwen3-8B checkpoint:
@@ -128,7 +128,7 @@ All result paths are relative to the checkout root.
 
 ## Core implementation
 
-The main Python implementation is in `experiments/`. The native feature and runtime programs are in `src/cpp/`.
+The main Python implementation is in `experiments/`. The native C++ feature and runtime programs are in `src/`.
 
 ## Citation
 

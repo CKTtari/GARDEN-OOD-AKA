@@ -31,7 +31,7 @@ from longmemeval_ood_detection_run import content_tokens
 
 
 ROOT = Path(__file__).resolve().parents[1]
-CPP_SOURCE = ROOT / "src" / "cpp" / "garden_feature_runtime.cpp"
+CPP_SOURCE = ROOT / "src" / "garden_feature_runtime.cpp"
 CPP_EXE = CPP_SOURCE.with_suffix(".exe")
 OUT_DIR = ROOT / "results" / "cpp-features"
 FAMILY_INDEX = {family: index for index, family in enumerate(COMMON_RELATION_FAMILIES)}

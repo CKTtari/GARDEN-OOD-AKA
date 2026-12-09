@@ -20,8 +20,8 @@ import multihoprag_ood_acquisition_run as multihop
 
 
 ROOT = Path(__file__).resolve().parents[1]
-CPP_SRC = ROOT / "src" / "cpp" / "garden_query_runtime.cpp"
-CPP_EXE = ROOT / "src" / "cpp" / "garden_query_runtime.exe"
+CPP_SRC = ROOT / "src" / "garden_query_runtime.cpp"
+CPP_EXE = ROOT / "src" / "garden_query_runtime.exe"
 OUT_DIR = ROOT / "results"
 RUNTIME_DIR = OUT_DIR / "cpp-runtime"
 TEX_DATA = ROOT / "results"

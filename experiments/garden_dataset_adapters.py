@@ -1,8 +1,8 @@
 """Dataset adapters for the benchmark QA and evidence workloads.
 
-The dataset loaders reuse the benchmark runners' raw-data and graph builders
-graph builders.  The extension loaders follow the corresponding archived
-scripts in ``the archived experiment directory`` but use the new support protocol.
+The dataset loaders reuse the benchmark runners' raw-data and graph builders.
+The extension loaders follow the benchmark dataset specifications under the
+unified support protocol.
 The adapters only construct deterministic protocol records and graph metadata.
 They do not encode text or fit an OOD detector; that separation keeps dataset
 selection independent of test-set model performance.

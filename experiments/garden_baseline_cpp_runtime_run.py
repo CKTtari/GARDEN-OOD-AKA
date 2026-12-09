@@ -18,7 +18,7 @@ from garden_dataset_adapters import LOADERS, load_extension_bundle
 from garden_protocol_validation_run import select_split_indices, snapshot_node_ids
 
 ROOT = Path(__file__).resolve().parents[1]
-CPP_SRC = ROOT / "src" / "cpp" / "garden_baseline_runtime.cpp"
+CPP_SRC = ROOT / "src" / "garden_baseline_runtime.cpp"
 CPP_EXE = CPP_SRC.with_suffix(".exe")
 OUT_DIR = ROOT / "results" / "cpp-runtime"
 

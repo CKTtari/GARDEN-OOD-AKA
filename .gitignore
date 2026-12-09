@@ -8,6 +8,6 @@ results/
 *.csv
 *.npz
 *.exe
-src/cpp/garden_feature_runtime
-src/cpp/garden_query_runtime
-src/cpp/garden_baseline_runtime
+src/garden_feature_runtime
+src/garden_query_runtime
+src/garden_baseline_runtime

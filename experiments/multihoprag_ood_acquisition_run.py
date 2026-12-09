@@ -1617,7 +1617,7 @@ def run(args):
     for row in int_rows:
         print(row, flush=True)
 
-    print("[8/8] Writing results results and config", flush=True)
+    print("[8/8] Writing results and config", flush=True)
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     edge_tag = getattr(args, "edge_policy", "typed")
     suffix = (

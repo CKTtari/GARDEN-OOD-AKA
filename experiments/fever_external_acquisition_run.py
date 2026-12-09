@@ -1763,7 +1763,7 @@ def run(args):
     for row in paired_rows:
         print(row, flush=True)
 
-    print("[6/7] Writing results results and config", flush=True)
+    print("[6/7] Writing results and config", flush=True)
     suffix = (
         f"fever_external_acquisition_seed{args.seed}_mem{args.memory_page_budget}_"
         f"page{args.page_budget}_sent{args.evidence_top_k}_"
